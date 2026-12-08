@@ -45,7 +45,7 @@ const PROJECTS = [
     desc: 'A modern and responsive portfolio built with React and Framer Motion, showcasing projects, skills, and achievements with smooth animations and interactive UI.',
     ss: '/portfolio.jpg',
     tech: ['React', 'Framer Motion', 'Vite'],
-    live: 'https://ankit-portfolio-iota-two.vercel.app',
+    live: 'https://ankitbhukar-portfolio.netlify.app',
     code: 'https://github.com/AnkitBhukarr/Ankit_Portfolio'
   },
   {

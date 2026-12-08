@@ -2,7 +2,7 @@
 Welcome to my personal portfolio website built with **React.js**, **Framer Motion**, and **modern UI design** principles.
 It showcases my work, projects, skills, and journey as a developer passionate about **AI, ML, and Web Technologies**.
 
-🌐 **Website:** [ankit-portfolio-iota-two.vercel.app](https://ankit-portfolio-iota-two.vercel.app)
+🌐 **Website:** [ankitbhukar-portfolio.netlify.app](https://ankitbhukar-portfolio.netlify.app)
 
 ## 🖼️ Screenshots
 
@@ -34,7 +34,7 @@ It showcases my work, projects, skills, and journey as a developer passionate ab
 | **Animation**       | Framer Motion                            |
 | **Contact Form**    | EmailJS                                  |
 | **Version Control** | Git & GitHub                             |
-| **Deployment**      | Vercel                                   |
+| **Deployment**      | Netlify                                  |
 
 ---
 
@@ -76,11 +76,11 @@ If you’d like to collaborate or just say hi 👋, feel free to reach out!
 
 ## 🌟 Deployment
 
-Deployed seamlessly on **Vercel** for continuous integration and fast CDN delivery.
+Deployed on **Netlify** for continuous integration and fast CDN delivery.
 Every push to the `main` branch triggers an automatic rebuild and deployment.
 
-* The EmailJS keys (`VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID`, `VITE_EMAILJS_PUBLIC_KEY`) are set in **Vercel → Project Settings → Environment Variables**, not committed to the repo.
-* `vercel.json` sends every route to `index.html`, so pages like `/about` work when opened directly or refreshed.
+* The EmailJS keys (`VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID`, `VITE_EMAILJS_PUBLIC_KEY`) are set in **Netlify → Site configuration → Environment variables**, not committed to the repo.
+* `public/_redirects` sends every route to `index.html`, so pages like `/about` work when opened directly or refreshed.
 
 ---
 
