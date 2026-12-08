@@ -2,46 +2,43 @@ import React from 'react'
 import { motion } from 'framer-motion'
 import { Github, ExternalLink } from 'lucide-react'
 
+// `ss` (screenshot in /public), `live` and `code` are optional:
+// a card without a screenshot shows a title placeholder, and missing links hide their button.
 const PROJECTS = [
   {
     title: 'ATS-Proof_Resume_Generator',
     desc: 'A web application that generates ATS-friendly resumes with optimized formatting and keyword integration.',
-    ss: '/ats-resume.png',
+    // ss: '/ats-resume.png',
     tech: ['React', 'Node.js', 'Python', 'Flask'],
-    live: '#',
-    code: 'https://github.com/Ankit008769/ATS-Proof-Resume-Generator'
+    code: 'https://github.com/AnkitBhukarr/ATS-Proof-Resume-Generator'
   },
   {
-  title: 'E-Shop',
-  desc: 'A full-stack e-commerce platform with user authentication, product management, and payment integration.',
-  ss: '/eshop.jpg',
-  tech: ['React', 'Node.js', 'MongoDB', 'Stripe'],
-  // live: 'https://e-shop-demo.streamlit.app/',
-  code: 'https://github.com/Ankit008769/E-Commerce-Store'
+    title: 'E-Shop',
+    desc: 'A full-stack e-commerce platform with user authentication, product management, and payment integration.',
+    // ss: '/eshop.jpg',
+    tech: ['React', 'Node.js', 'MongoDB', 'Stripe'],
+    code: 'https://github.com/AnkitBhukarr/E-Commerce-Store'
   },
   {
     title: 'Wine-Quality-Predictor',
     desc: 'A machine learning model for predicting wine quality based on physicochemical properties.',
-    ss: '/wine-predictor.png',
+    // ss: '/wine-predictor.png',
     tech: ['Python', 'scikit-learn', 'Pandas', 'Matplotlib'],
-    live: '#',
-    // code: 'https://github.com/kunjdesai/ISL-Interpreter'
   },
   {
-  title: '💼 Portfolio Website',
-  desc: 'A modern and responsive portfolio built with React and Framer Motion, showcasing projects, skills, and achievements with smooth animations and interactive UI.',
-  ss: '/portfolio.jpg',
-  tech: ['React', 'Framer Motion', 'Tailwind CSS'],
-  live: '#',
-  code: 'https://github.com/Ankit008769/Ankit_Portfolio'
+    title: '💼 Portfolio Website',
+    desc: 'A modern and responsive portfolio built with React and Framer Motion, showcasing projects, skills, and achievements with smooth animations and interactive UI.',
+    ss: '/portfolio.jpg',
+    tech: ['React', 'Framer Motion', 'Vite'],
+    live: 'https://ankit-portfolio-iota-two.vercel.app',
+    code: 'https://github.com/AnkitBhukarr/Ankit_Portfolio'
   },
   {
     title: 'NSS NITH',
     desc: 'A Website for the National Service Scheme (NSS) at NIT Hamirpur, providing information about events, activities, and volunteer opportunities.',
     ss: '/Docuchat.png',
     tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Auth.js'],
-    // live: 'https://docuchat-chatbot.streamlit.app/',
-    code: 'https://github.com/Ankit008769/NSS-NITH'
+    code:'https://github.com/AnkitBhukarr/NSS-NITH'
   },
 ]
 
@@ -87,16 +84,42 @@ export default function Projects() {
               }}
             >
               <motion.div className="ss" whileHover={{ scale: 1.05 }} style={{ borderRadius: 12, overflow: 'hidden' }}>
-                <img
-                  src={p.ss}
-                  alt={p.title}
-                  style={{
-                    width: '100%',
-                    height: '200px',
-                    objectFit: 'cover',
-                    borderRadius: 12
-                  }}
-                />
+                {p.ss ? (
+                  <img
+                    src={p.ss}
+                    alt={p.title}
+                    style={{
+                      width: '100%',
+                      height: '200px',
+                      objectFit: 'cover',
+                      borderRadius: 12
+                    }}
+                  />
+                ) : (
+                  <div
+                    role="img"
+                    aria-label={p.title}
+                    style={{
+                      width: '100%',
+                      height: '200px',
+                      boxSizing: 'border-box',
+                      borderRadius: 12,
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      padding: 20,
+                      textAlign: 'center',
+                      background: 'linear-gradient(135deg, rgba(14,165,233,0.18), rgba(8,145,178,0.04))',
+                      border: '1px solid rgba(0,255,255,0.08)',
+                      color: '#0ea5e9',
+                      fontSize: 20,
+                      fontWeight: 600,
+                      wordBreak: 'break-word'
+                    }}
+                  >
+                    {p.title.replace(/[_-]/g, ' ')}
+                  </div>
+                )}
               </motion.div>
 
               <div style={{ marginTop: 12 }}>
@@ -122,47 +145,51 @@ export default function Projects() {
                 </div>
 
                 <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 10 }}>
-                  <motion.a
-                    href={p.code}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="btn"
-                    whileHover={{ scale: 1.08 }}
-                    style={{
-                      display: 'flex',
-                      alignItems: 'center',
-                      gap: 5,
-                      background: 'rgba(255,255,255,0.05)',
-                      color: '#0ea5e9',
-                      padding: '6px 12px',
-                      borderRadius: 8,
-                      fontSize: 13,
-                      border: '1px solid rgba(0,255,255,0.1)',
-                      textDecoration: 'none'
-                    }}
-                  >
-                    <Github size={14} /> Code
-                  </motion.a>
-                  <motion.a
-                    href={p.live}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="btn"
-                    whileHover={{ scale: 1.08 }}
-                    style={{
-                      display: 'flex',
-                      alignItems: 'center',
-                      gap: 5,
-                      background: 'linear-gradient(90deg, #06b6d4, #0891b2)',
-                      color: '#fff',
-                      padding: '6px 12px',
-                      borderRadius: 8,
-                      fontSize: 13,
-                      textDecoration: 'none'
-                    }}
-                  >
-                    <ExternalLink size={14} /> Live
-                  </motion.a>
+                  {p.code && (
+                    <motion.a
+                      href={p.code}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="btn"
+                      whileHover={{ scale: 1.08 }}
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        gap: 5,
+                        background: 'rgba(255,255,255,0.05)',
+                        color: '#0ea5e9',
+                        padding: '6px 12px',
+                        borderRadius: 8,
+                        fontSize: 13,
+                        border: '1px solid rgba(0,255,255,0.1)',
+                        textDecoration: 'none'
+                      }}
+                    >
+                      <Github size={14} /> Code
+                    </motion.a>
+                  )}
+                  {p.live && (
+                    <motion.a
+                      href={p.live}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="btn"
+                      whileHover={{ scale: 1.08 }}
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        gap: 5,
+                        background: 'linear-gradient(90deg, #06b6d4, #0891b2)',
+                        color: '#fff',
+                        padding: '6px 12px',
+                        borderRadius: 8,
+                        fontSize: 13,
+                        textDecoration: 'none'
+                      }}
+                    >
+                      <ExternalLink size={14} /> Live
+                    </motion.a>
+                  )}
                 </div>
               </div>
             </motion.div>

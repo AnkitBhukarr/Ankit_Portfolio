@@ -2,12 +2,14 @@
 Welcome to my personal portfolio website built with **React.js**, **Framer Motion**, and **modern UI design** principles.
 It showcases my work, projects, skills, and journey as a developer passionate about **AI, ML, and Web Technologies**.
 
-🌐 **Website:** [[[Ankit-Portfolio]]]((https://ankitbhukar-portfolio.netlify.app/))
+🌐 **Website:** [ankit-portfolio-iota-two.vercel.app](https://ankit-portfolio-iota-two.vercel.app)
 
-🖼️ **Screenshots**
-<img width="1902" height="994" alt="Screenshot 2025-11-30 192517" src = "https://github.com/Ankit008769/Ankit_Portfolio/issues/1#issue-3703589208"  />
-<img width="1894" height="992" alt="Screenshot 2025-11-30 192601" src = "https://github.com/Ankit008769/Ankit_Portfolio/issues/2" />
-<img width="1903" height="1044" alt="Screenshot 2025-11-30 192542" src = "https://github.com/Ankit008769/Ankit_Portfolio/issues/3"/>
+## 🖼️ Screenshots
+
+| Home | Resume | Contact |
+| ---- | ------ | ------- |
+| ![Home page](docs/screenshots/home.png) | ![Resume page](docs/screenshots/resume.png) | ![Contact page](docs/screenshots/contact.png) |
+
 ---
 
 ## 🚀 Features
@@ -26,11 +28,13 @@ It showcases my work, projects, skills, and journey as a developer passionate ab
 | Category            | Tools / Libraries                        |
 | ------------------- | ---------------------------------------- |
 | **Frontend**        | React.js, HTML5, CSS3, JavaScript (ES6+) |
-| **Styling**         | Tailwind CSS / Custom CSS                |
+| **Build Tool**      | Vite                                     |
+| **Routing**         | React Router                             |
+| **Styling**         | Custom CSS                               |
 | **Animation**       | Framer Motion                            |
 | **Contact Form**    | EmailJS                                  |
 | **Version Control** | Git & GitHub                             |
-| **Deployment**      | Vercel / Netlify                         |
+| **Deployment**      | Vercel                                   |
 
 ---
 
@@ -40,19 +44,24 @@ To run this project locally:
 
 ```bash
 # 1️⃣ Clone the repository
-git clone https://github.com/Ankit008769/Ankit_Portfolio.git
+git clone https://github.com/AnkitBhukarr/Ankit_Portfolio.git
 
 # 2️⃣ Navigate to project directory
-cd ankitbhukar-portfolio
+cd Ankit_Portfolio
 
 # 3️⃣ Install dependencies
 npm install
 
-# 4️⃣ Run development server
-npm start or npm run dev
+# 4️⃣ Add your EmailJS keys for the contact form
+cp .env.example .env   # then fill in the three values
+
+# 5️⃣ Run development server
+npm run dev
 ```
 
-Now open [http://localhost:3000](http://localhost:3000) in your browser 🚀
+Now open [http://localhost:5173](http://localhost:5173) in your browser 🚀
+
+To make a production build, run `npm run build` (output goes to `dist/`) and `npm run preview` to check it locally.
 
 ---
 
@@ -69,6 +78,9 @@ If you’d like to collaborate or just say hi 👋, feel free to reach out!
 
 Deployed seamlessly on **Vercel** for continuous integration and fast CDN delivery.
 Every push to the `main` branch triggers an automatic rebuild and deployment.
+
+* The EmailJS keys (`VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID`, `VITE_EMAILJS_PUBLIC_KEY`) are set in **Vercel → Project Settings → Environment Variables**, not committed to the repo.
+* `vercel.json` sends every route to `index.html`, so pages like `/about` work when opened directly or refreshed.
 
 ---
 

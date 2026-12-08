@@ -200,7 +200,7 @@ export default function Resume() {
             { name: "🏆 Codeforces", link: "https://codeforces.com/profile/ankitbhukar1234" },
             { name: "🏆 LeetCode", link: "https://leetcode.com/u/ankitbhukar/" },
             { name: "🏆 GFG", link: "https://www.geeksforgeeks.org/profile/ankitbhukar" },
-            { name: "💻 GitHub", link: "https://github.com/Ankit008769" },
+            { name: "💻 GitHub", link: "https://github.com/AnkitBhukarr" },
             { name: "💼 LinkedIn", link: "https://www.linkedin.com/in/ankit-bhukar-4525ab324/" },
           ].map((site) => (
             <motion.a

@@ -26,7 +26,7 @@ const IMAGES = {
     },
     
     {
-      id: 1,
+      id: 2,
       caption:
         "📂ProfileX - Smart Data Profiler + Preprocessor",
       photos: ["/gallery/profilex.jpeg", "/gallery/profilex2.jpeg","/gallery/profilex3.jpeg", "/gallery/profilex4.jpeg"],
@@ -41,7 +41,7 @@ const IMAGES = {
     {
       id: 2,
       caption: "Technical Lead at SCET AI Club 🤖",
-      photos: ["/gallery/techlead.png"],
+      photos: [], // add "/gallery/techlead.png" here once the photo is in public/gallery
     },
   ],
 };
@@ -146,6 +146,7 @@ export default function Gallery() {
               whileHover={{ y: -4 }}
             >
               <p className="caption">{post.caption}</p>
+              {post.photos.length > 0 && (
               <div
                 className={`photo-grid ${
                   post.photos.length > 1 ? "multi" : "single"
@@ -159,10 +160,11 @@ export default function Gallery() {
                     transition={{ type: "spring", stiffness: 250 }}
                     onClick={() => openZoom(post, i)}
                   >
-                    <img src={src} alt="gallery" />
+                    <img src={src} alt={post.caption} loading="lazy" />
                   </motion.div>
                 ))}
               </div>
+              )}
             </motion.div>
           ))}
         </motion.div>
