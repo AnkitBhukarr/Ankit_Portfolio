@@ -15,8 +15,8 @@ const CERTS = {
     //   title: "Solution Challenge",
     //   org: "Google Developers",
     //   date: "2023",
-    //   img: "/certs/hack2skill.png",
-    //   link: "/certs/hack2skill.png",
+    //   img: "/certs/hack2skill.jpg",
+    //   link: "/certs/hack2skill.jpg",
     // },
     // {
     //   title: "ADira",
@@ -27,26 +27,26 @@ const CERTS = {
     // },
   ],
   other: [
-    {
+    // {
     //   title: "codathon",
     //   org: "SCET tech fest",
     //   date: "2025",
-    //   img: "/certs/codathon.png",
-    //   link: "/certs/codathon.png",
-    },
+    //   img: "/certs/codathon.jpg",
+    //   link: "/certs/codathon.jpg",
+    // },
     // {
     //   title: "bugbuzz",
     //   org: "SCET tech fest",
     //   date: "2025",
-    //   img: "/certs/bugbuzz.png",
-    //   link: "/certs/bugbuzz.png",
+    //   img: "/certs/bugbuzz.jpg",
+    //   link: "/certs/bugbuzz.jpg",
     // },
     // {
     //   title: "Dataloom",
     //   org: "SCET",
     //   date: "2024",
-    //   img: "/certs/dataloom.png",
-    //   link: "/certs/dataloom.png",
+    //   img: "/certs/dataloom.jpg",
+    //   link: "/certs/dataloom.jpg",
     // },
   ],
 };
@@ -89,8 +89,10 @@ export default function Certificates() {
         </div>
 
         {/* Certificates Grid */}
+        {CERTS[tab].length === 0 && (
+          <p style={{ marginTop: 28, color: "#888" }}>No certificates here yet.</p>
+        )}
 
-        
         <div
           className="certs-grid"
           style={{
