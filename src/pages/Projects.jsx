@@ -6,10 +6,25 @@ import { Github, ExternalLink } from 'lucide-react'
 // a card without a screenshot shows a title placeholder, and missing links hide their button.
 const PROJECTS = [
   {
-    title: 'ATS-Proof_Resume_Generator',
-    desc: 'A web application that generates ATS-friendly resumes with optimized formatting and keyword integration.',
-    // ss: '/ats-resume.png',
-    tech: ['React', 'Node.js', 'Python', 'Flask'],
+    title: '🎙️ InterviewIQ',
+    desc: 'An AI mock-interview platform with role-specific questions, follow-ups and rubric-based feedback, a 108-question practice mode, and a coding lab that runs JS, TS, Python, Java, C++ and SQL solutions against hidden tests in a sandbox.',
+    ss: '/projects/interviewiq.jpg',
+    tech: ['TypeScript', 'React', 'Node.js', 'Express', 'MongoDB', 'OpenAI API', 'Cloud Run', 'Playwright'],
+    live: 'https://interview-iq-woad-eight.vercel.app',
+    code: 'https://github.com/AnkitBhukarr/interview-iq'
+  },
+  {
+    title: '🛒 CampusCart',
+    desc: 'A multi-shop campus marketplace with 4 role-based portals, atomic stock reservations, idempotent checkout retries and crash recovery. Signup is limited to verified @nith.ac.in emails with OTP.',
+    tech: ['React', 'Node.js', 'Express', 'MongoDB', 'Google Cloud'],
+    code: 'https://github.com/AnkitBhukarr/campuscart'
+  },
+  {
+    title: '📄 CareerForge Pro',
+    desc: 'An AI-powered ATS resume platform: job-description analysis and ATS scoring with the Gemini API, PDF export via Puppeteer, and Stripe payments with webhook signature verification.',
+    ss: '/projects/careerforge.jpg',
+    tech: ['React', 'Redux Toolkit', 'Node.js', 'Express', 'MongoDB', 'Gemini API', 'Stripe', 'Puppeteer'],
+    live: 'https://ats-proof-resume-generator.vercel.app',
     code: 'https://github.com/AnkitBhukarr/ATS-Proof-Resume-Generator'
   },
   {
@@ -36,9 +51,10 @@ const PROJECTS = [
   {
     title: 'NSS NITH',
     desc: 'A Website for the National Service Scheme (NSS) at NIT Hamirpur, providing information about events, activities, and volunteer opportunities.',
-    ss: '/Docuchat.png',
+    ss: '/projects/nss-nith.jpg',
     tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Auth.js'],
-    code:'https://github.com/AnkitBhukarr/NSS-NITH'
+    live: 'https://nss-nith.vercel.app',
+    code: 'https://github.com/AnkitBhukarr/NSS-NITH'
   },
 ]
 
